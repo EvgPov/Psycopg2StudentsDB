@@ -3,4 +3,12 @@ name = "psycopg2studentsdb"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "dotenv>=0.9.9",
+    "psycopg2-binary>=2.9.12",
+]
+
+[dependency-groups]
+dev = [
+    "types-psycopg2>=2.9.21.20260422",
+]
